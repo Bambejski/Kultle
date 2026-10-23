@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kultle - Quiz z kultowych filmów polskiego kina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Kultle</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#quiz">Gra</a></li>
+                <li><a href="#zasady">Zasady</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- sekcja z grą -->
+        <section id="quiz" class="quiz-section">
+            <div class="quiz-status">
+                <span id="question-counter">Pytanie: 1</span>
+                <span id="score-display">Wynik: 0 pkt</span>
+            </div>
+
+            <!-- odtwarzacz wideo YouTube -->
+            <div class="video-wrapper">
+                <div id="player"></div>
+            </div>
+
+            <!-- pytania i przycisków odpowiedzi -->
+            <div class="question-container">
+                <h2 id="question-title">Ładowanie pytania...</h2>
+                <div id="options-grid" class="options-grid">
+                    <button class="option-btn" type="button" disabled>Opcja A</button>
+                    <button class="option-btn" type="button" disabled>Opcja B</button>
+                    <button class="option-btn" type="button" disabled>Opcja C</button>
+                    <button class="option-btn" type="button" disabled>Opcja D</button>
+                </div>
+            </div>
+
+            <!-- wiadomość zwrotna po wybraniu odpowiedzi -->
+            <div id="feedback-box" class="feedback-box hidden">
+                <p id="feedback-message"></p>
+                <button id="next-btn" type="button">Następne pytanie ➔</button>
+            </div>
+        </section>
+
+        <!-- zasady -->
+        <section id="zasady" class="info-section">
+            <h2>Zasady gry</h2>
+            <ol>
+                <li>Obejrzyj krótki fragment kultowego polskiego filmu.</li>
+                <li>Wideo zatrzyma się automatycznie tuż przed wypowiedzeniem słynnej kwestii.</li>
+                <li>Wybierz jedną z 4 odpowiedzi, aby dokończyć cytat.</li>
+                <li>Za każdą poprawną odpowiedź zdobywasz punkt!</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <!-- stopka -->
+    <footer>
+        <p>&copy; 2026 Filmowy Cytat Quiz. Strona stworzona na potrzeby projektu uczelnianego.</p>
+        <p><a href="https://github.com/Bambejski/Kultle" target="_blank" rel="noopener noreferrer">Zobacz repozytorium na GitHubie</a></p>
+    </footer>
+
+    <!-- skrypty JS -->
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

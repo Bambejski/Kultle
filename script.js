@@ -1,0 +1,1 @@
+console.log("Aplikacja Quiz została zainicjalizowana.");
