@@ -9,7 +9,9 @@
 <body>
     <header>
         <div class="logo">
-            <h1>Kultle</h1>
+            <h1 class="logo-title">
+                <span class="text-black">KUL</span><span class="text-red">TLE</span>
+            </h1>       
         </div>
         <nav>
             <ul>
@@ -27,9 +29,19 @@
                 <span id="score-display">Wynik: 0 pkt</span>
             </div>
 
-            <!-- odtwarzacz wideo YouTube -->
+            <!-- odtwarzacz wideo -->
             <div class="video-wrapper">
                 <div id="player"></div>
+                <div class="video-overlay"></div>
+            </div>
+            <!-- suwak glosnosci -->
+            <div class="volume-container">
+                <label for="volume-slider">Głośność</label>
+                <input type="range" id="volume-slider" min="0" max="100" value="100">
+            </div>
+            <!-- przycisk startu -->
+            <div class="video-controls">
+                <button id="play-scene-btn" type="button">Rozpocznij scenę</button>
             </div>
 
             <!-- pytania i przycisków odpowiedzi -->

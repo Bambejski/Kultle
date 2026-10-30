@@ -30,7 +30,6 @@ header {
 .text-black {
     color: #000000;
 }
-
 .text-red {
     color: #dc3545;
 }
@@ -39,17 +38,14 @@ nav ul {
     list-style: none;
     gap: 20px;
 }
-
 nav a {
     color: #212529;
     text-decoration: none;
     font-weight: 500;
 }
-
 nav a:hover {
     color: #0d6efd;
 }
-
 #theme-btn {
     padding: 8px 16px;
     background-color: transparent;
@@ -66,17 +62,37 @@ main{
     flex-direction: column;
 }
 /*Sekcja z gra*/
-.video-wrapper{
-    aspect-ratio: 16/9;
+.video-wrapper {
+    position: relative;
     width: 100%;
-    border-radius: 12px;
+    aspect-ratio: 16 / 9;
+    background-color: #000000;
+    border-radius: 8px;
     overflow: hidden;
-    background-color: #000;
 }
-.video-wrapper iframe, #player {
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
+    z-index: 10;
+    background: transparent;
+}
+.video-wrapper iframe, #player {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 135%; 
+    height: 135%; 
+    transform: translate(-50%, -50%);
     border: none;
+}
+.video-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
 }
 .question-container{
     display: grid;
@@ -98,16 +114,35 @@ main{
     margin-bottom: 15px;
     font-size: 1.2rem;
 }
-.option-btn:not(:disabled):hover {
-    border-color: #0d6efd;
-    background-color: #e7f1ff;
+#play-scene-btn {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
 }
-
+#play-scene-btn:hover {
+    background-color: #0b5ed7;
+}
 .option-btn:disabled {
+    background-color: #6c757d;
     cursor: not-allowed;
     opacity: 0.6;
 }
-
+.volume-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.2rem;
+}
+#volume-slider {
+    cursor: pointer;
+    accent-color: #0d6efd; 
+}
 /*stopka*/
 footer {
     text-align: center;
