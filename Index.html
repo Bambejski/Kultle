@@ -58,7 +58,16 @@
             <!-- wiadomość zwrotna po wybraniu odpowiedzi -->
             <div id="feedback-box" class="feedback-box hidden">
                 <p id="feedback-message"></p>
-                <button id="next-btn" type="button">Następne pytanie ➔</button>
+                <button id="next-btn" type="button">Następne pytanie</button>
+            </div>
+        </section>
+        <!-- ekran podsumowania gry -->
+        <section id="result-box" class="result-section hidden">
+            <h2>Koniec Quizu!</h2>
+            <p id="final-score-text">Twój wynik: 0 / 0</p>
+            <p id="high-score-text">Najlepszy wynik: 0</p>
+            <div class="video-controls">
+                <button id="restart-btn" type="button">Zagraj ponownie</button>
             </div>
         </section>
 
@@ -82,7 +91,7 @@
     </footer>
 
     <!-- skrypty JS -->
-    <script src="questions.js"></script>
+    <script src="question.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

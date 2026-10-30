@@ -119,14 +119,14 @@ main{
     font-size: 1.1rem;
     font-weight: bold;
     color: #ffffff;
-    background-color: #0d6efd;
+    background-color: #dc3545;
     border: none;
     border-radius: 8px;
     cursor: pointer;
     transition: background-color 0.2s, transform 0.1s;
 }
 #play-scene-btn:hover {
-    background-color: #0b5ed7;
+    background-color: #861621;
 }
 .option-btn:disabled {
     background-color: #6c757d;
@@ -141,7 +141,72 @@ main{
 }
 #volume-slider {
     cursor: pointer;
-    accent-color: #0d6efd; 
+    accent-color: #dc3545; 
+}
+#next-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #ffffff;
+    background-color: #dc3545;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+/*ekran podsumowania*/
+.result-section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(18, 18, 18, 0.95);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    z-index: 50;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.result-section h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin: 0;
+}
+#final-score-text {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0d6efd;
+    margin: 5px 0;
+}
+#high-score-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+#restart-btn {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #198754;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+#restart-btn:hover {
+    background-color: #157347;
+    transform: scale(1.03);
+}
+#restart-btn:active {
+    transform: scale(0.98);
 }
 /*stopka*/
 footer {
@@ -149,4 +214,8 @@ footer {
     padding: 25px;
     margin-top: 40px;
     font-size: 0.9rem;
+}
+
+.hidden {
+    display: none !important;
 }
