@@ -34,7 +34,7 @@ const quizQuestions = [
 {
     id: 3,
     movieTitle: "Fanatyk (2017)",
-    question: "Co powiedział kiedy dowiedział się o śmierci zbyszka?",
+    question: "Co powiedział Andrzej kiedy dowiedział się o śmierci zbyszka?",
     videoId: "UURQDuvKRK4",
     startTime: 6,
     pauseTime: 12,
@@ -92,6 +92,70 @@ const quizQuestions = [
       "B. Automobilem",
       "C. Konno",
       "D. Na Kocie"
+    ],
+    correctAnswer: 3
+  },
+  {
+    id: 7,
+    movieTitle: "1670 (2025)",
+    question: "Co zaczyna się na ż i po cichu włada polską?",
+    videoId: "lfASHu4dNy4",
+    startTime: 0,
+    pauseTime: 4,
+    endTime: 8,
+    options: [
+      "A. Żyto",
+      "B. Żydzi",
+      "C. Żubry",
+      "D. Żmije"
+    ],
+    correctAnswer: 0
+  },
+  {
+    id: 8,
+    movieTitle: "M-jak Miłość (2000)",
+    question: "W co wpadła Hanka",
+    videoId: "iyH1Lp4lRHk",
+    startTime: 0,
+    pauseTime: 6,
+    endTime: 10,
+    options: [
+      "A. Dziecko",
+      "B. Eksplozję",
+      "C. Kartony",
+      "D. Drzewo"
+    ],
+    correctAnswer: 2
+  },
+  {
+    id: 9,
+    movieTitle: "Chłopaki nie płaczą (2000)",
+    question: "Jakie zwierzęta są w polsce?",
+    videoId: "2jAbD-LFmm4",
+    startTime: 11,
+    pauseTime: 26,
+    endTime: 34,
+    options: [
+      "A. Żubr, Bóbr, Łoś, Lis, Wilk, Kuna, Koń, Wydra, Ryjówka, Zając",
+      "B. Gepard, Tygrys, Lew, Słoń, Zebra, Krokodyl, Hipopotam, Nosorożec, Kangur, Panda",
+      "C. Słoń",
+      "D. Jeż, Jeżnik, Jeżowierz, Jeżyk, Jeżowaty, Jeżozwierz"
+    ],
+    correctAnswer: 0
+  },
+  {
+    id: 10,
+    movieTitle: "Chłopaki nie płaczą (2000)",
+    question: "Jaki na nazwisko ma Jarosław",
+    videoId: "H5Z3GBdyg2Q",
+    startTime: 60,
+    pauseTime: 67,
+    endTime: 75,
+    options: [
+      "A. Podkowa",
+      "B. Borowik",
+      "C. Słoń",
+      "D. Psikuta"
     ],
     correctAnswer: 3
   },

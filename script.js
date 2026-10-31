@@ -40,6 +40,7 @@ function onYouTubeIframeAPIReady() {
             'rel': 0,
             'fs': 0,
             'modestbranding': 1,
+            'playsinline': 1,
             'start': firstQuestion.startTime,
             'origin': window.location.origin
         },
@@ -137,13 +138,6 @@ volumeSlider.addEventListener('input', (e) => {
     }
 });
 
-function enableOptions() {
-    optionButtons.forEach((btn, index) => {
-        btn.disabled = false;
-        btn.onclick = () => handleAnswer(index);
-    });
-}
-
 
 function handleAnswer(selectedIndex) {
     if (isAnswered) return;
@@ -153,11 +147,13 @@ function handleAnswer(selectedIndex) {
         score++;
         if (scoreDisplay) scoreDisplay.textContent = `Wynik: ${score} pkt`;
         optionButtons[selectedIndex].classList.add('correct');
-        feedbackMessage.textContent = "Poprawna odpowiedź!";
+        feedbackBox.className = 'feedback-box correct-box';
+        feedbackMessage.innerHTML = 'Brawo! Poprawna odpowiedź!';
     } else {
         optionButtons[selectedIndex].classList.add('wrong');
         optionButtons[q.correctAnswer].classList.add('correct');
-        feedbackMessage.textContent = "Zła odpowiedź!";
+        feedbackBox.className = 'feedback-box wrong-box';
+        feedbackMessage.innerHTML = 'Niestety, to zła odpowiedź.';
     }
 
     feedbackBox.classList.remove('hidden');
@@ -191,6 +187,13 @@ function showResults() {
     resultSection.classList.remove('hidden');
 
     finalScoreText.textContent = `Twój wynik: ${score} / ${activeQuestions.length}`;
+    const savedHighScore = localStorage.getItem('kultle-high-score') || 0;
+    if (score > savedHighScore) {
+        localStorage.setItem('kultle-high-score', score);
+        highScoreText.textContent = `Nowy Rekord! Najlepszy wynik: ${score}`;
+    } else {
+        highScoreText.textContent = `Najlepszy wynik w historii: ${savedHighScore}`;
+    }
 }
 
 if (restartBtn) {
@@ -203,5 +206,30 @@ if (restartBtn) {
         quizSection.classList.remove('hidden');
 
         loadQuestion();
+    });
+}
+
+const themeToggleBtn = document.getElementById('theme-toggle');
+
+const currentTheme = localStorage.getItem('kultle-theme');
+
+if (currentTheme === 'light') {
+    document.body.classList.add('light-mode');
+    if (themeToggleBtn) themeToggleBtn.textContent = '☀️';
+}
+
+if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+
+        const isLight = document.body.classList.contains('light-mode');
+
+        if (isLight) {
+            localStorage.setItem('kultle-theme', 'light');
+            themeToggleBtn.textContent = '☀️';
+        } else {
+            localStorage.setItem('kultle-theme', 'dark');
+            themeToggleBtn.textContent = '🌙';
+        }
     });
 }
