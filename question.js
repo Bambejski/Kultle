@@ -8,10 +8,10 @@ const quizQuestions = [
     pauseTime: 31,
     endTime: 38,
     options: [
-      "A. Bunkrów nie ma, ale też jest zajebiście!",
-      "B. Bunkry są, ale też jest zajebiście!",
+      "A. Bunkrów nie ma, ale też jest zaj*biście!",
+      "B. Bunkry są, ale też jest zaj*biście!",
       "C. Nie ma",
-      "D. Bunkry są, ale nie jest zajebiście!"
+      "D. Bunkry są, ale nie jest zaj*biście!"
     ],
     correctAnswer: 0
 },
@@ -41,7 +41,7 @@ const quizQuestions = [
     endTime: 16,
     options: [
       "A. O nie, Zbyszek nie żyje",
-      "B. I bardzo kurwa dobrze",
+      "B. I bardzo k*rwa dobrze",
       "C. Nic",
       "D. Niech spoczywa w pokoju"
     ],
