@@ -49,19 +49,19 @@ const quizQuestions = [
   },
   {
     id: 4,
-    movieTitle: "Pitbull (2005)",
-    question: "Z jakiego powodu łysy był taki wściekły na ekspednientkę?",
-    videoId: "srnBKviwbbw",
-    startTime: 1,
-    pauseTime: 10,
-    endTime: 24,
+    movieTitle: "Chłopaki nie płaczą (2000)",
+    question: "Jaki na nazwisko ma Jarosław",
+    videoId: "H5Z3GBdyg2Q",
+    startTime: 60,
+    pauseTime: 67,
+    endTime: 75,
     options: [
-      "A. wydała mu za dużo reszty",
-      "B. Dała mu za małe buty",
-      "C. Dała mu za mało reszty",
-      "D. Krzywo się na niego spojrzała"
+      "A. Podkowa",
+      "B. Borowik",
+      "C. Słoń",
+      "D. Psikuta"
     ],
-    correctAnswer: 1
+    correctAnswer: 3
   },
   {
     id: 5,
@@ -142,21 +142,5 @@ const quizQuestions = [
       "D. Jeż, Jeżnik, Jeżowierz, Jeżyk, Jeżowaty, Jeżozwierz"
     ],
     correctAnswer: 0
-  },
-  {
-    id: 10,
-    movieTitle: "Chłopaki nie płaczą (2000)",
-    question: "Jaki na nazwisko ma Jarosław",
-    videoId: "H5Z3GBdyg2Q",
-    startTime: 60,
-    pauseTime: 67,
-    endTime: 75,
-    options: [
-      "A. Podkowa",
-      "B. Borowik",
-      "C. Słoń",
-      "D. Psikuta"
-    ],
-    correctAnswer: 3
-  },
+  }
 ];
